@@ -13,8 +13,7 @@
   if (!script) return;
 
   var cfg = {
-    endpoint: script.getAttribute('data-endpoint') || 'https://n8n-lbry-production.up.railway.app/webhook/support-chat',
-    client: script.getAttribute('data-client'),
+    endpoint: script.getAttribute('data-endpoint') || 'https://n8n-production-25052b22.up.railway.app/webhook/support-chat',    client: script.getAttribute('data-client'),
     key: script.getAttribute('data-key'),
     name: script.getAttribute('data-name') || 'Support',
     color: script.getAttribute('data-color') || '#111827',
